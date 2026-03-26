@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Whale Play — Palette A Revisions</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: #1a1a1a; color: #fff; padding: 40px; }
+  h1 { text-align: center; margin-bottom: 12px; font-size: 28px; letter-spacing: 2px; }
+  h2 { text-align: center; margin-bottom: 40px; font-size: 14px; color: #666; font-weight: 400; }
+  .palette-section { margin-bottom: 60px; }
+  .palette-title { font-size: 22px; margin-bottom: 8px; }
+  .palette-desc { color: #999; margin-bottom: 20px; font-size: 14px; }
+  .swatches { display: flex; gap: 0; border-radius: 12px; overflow: hidden; margin-bottom: 20px; }
+  .swatch { flex: 1; height: 100px; display: flex; align-items: flex-end; padding: 8px 12px; font-size: 11px; font-weight: 600; }
+  .swatch.dark-text { color: #1a1a1a; }
+  .swatch.light-text { color: #fff; }
+  .preview { border-radius: 12px; padding: 24px; max-width: 400px; }
+  .preview-header { font-size: 18px; font-weight: 800; letter-spacing: 3px; margin-bottom: 16px; text-transform: uppercase; }
+  .preview-row { display: flex; align-items: center; padding: 10px 12px; margin-bottom: 6px; border-radius: 6px; font-size: 14px; font-weight: 600; }
+  .preview-rank { width: 28px; font-weight: 800; }
+  .preview-name { flex: 1; }
+  .preview-stat { font-weight: 800; }
+</style>
+</head>
+<body>
+
+<h1>PALETTE A — TUNED UP</h1>
+<h2>Three eccentric variations on the Midnight Broadcast direction</h2>
+
+<!-- A1: Neon Stadium -->
+<div class="palette-section">
+  <div class="palette-title">A1 — Neon Stadium</div>
+  <div class="palette-desc">Cranked neon. Electric yellow gold, hot cyan, radioactive green. Vegas scoreboard energy.</div>
+  <div class="swatches">
+    <div class="swatch light-text" style="background: #06060f;">BG Primary<br>#06060F</div>
+    <div class="swatch light-text" style="background: #0f0f24;">BG Secondary<br>#0F0F24</div>
+    <div class="swatch dark-text" style="background: #ffe019;">Neon Gold<br>#FFE019</div>
+    <div class="swatch dark-text" style="background: #00e5ff;">Hot Cyan<br>#00E5FF</div>
+    <div class="swatch dark-text" style="background: #39ff14;">Radioactive Green<br>#39FF14</div>
+    <div class="swatch light-text" style="background: #ff1744;">Hot Red<br>#FF1744</div>
+    <div class="swatch light-text" style="background: #ff6d00;">Fire Orange<br>#FF6D00</div>
+    <div class="swatch dark-text" style="background: #f0f0f0;">Text<br>#F0F0F0</div>
+  </div>
+  <div class="preview" style="background: #06060f;">
+    <div class="preview-header" style="color: #ffe019; text-shadow: 0 0 20px rgba(255,224,25,0.4);">🏆 Leaderboard</div>
+    <div class="preview-row" style="background: linear-gradient(90deg, rgba(255,224,25,0.12), transparent); border-left: 3px solid #ffe019; box-shadow: 0 0 12px rgba(255,224,25,0.08);">
+      <span class="preview-rank" style="color: #ffe019;">1</span>
+      <span class="preview-name" style="color: #f0f0f0;">POC — Dodgers</span>
+      <span class="preview-stat" style="color: #39ff14; text-shadow: 0 0 8px rgba(57,255,20,0.4);">12 HR</span>
+    </div>
+    <div class="preview-row" style="background: rgba(255,255,255,0.03); border-left: 3px solid transparent;">
+      <span class="preview-rank" style="color: #555;">2</span>
+      <span class="preview-name" style="color: #f0f0f0;">MVB — Yankees</span>
+      <span class="preview-stat" style="color: #00e5ff;">10 HR</span>
+    </div>
+    <div class="preview-row" style="background: rgba(255,255,255,0.03); border-left: 3px solid transparent;">
+      <span class="preview-rank" style="color: #555;">3</span>
+      <span class="preview-name" style="color: #f0f0f0;">Dubov — Phillies</span>
+      <span class="preview-stat" style="color: #ccc;">9 HR</span>
+    </div>
+    <div class="preview-row" style="background: rgba(255,23,68,0.08); border-left: 3px solid #ff1744;">
+      <span class="preview-rank" style="color: #ff1744;">16</span>
+      <span class="preview-name" style="color: #666;">Brolf — A's</span>
+      <span class="preview-stat" style="color: #ff1744; text-shadow: 0 0 8px rgba(255,23,68,0.3);">2 HR</span>
+    </div>
+  </div>
+</div>
+
+<!-- A2: Whale Teal -->
+<div class="palette-section">
+  <div class="palette-title">A2 — Whale Teal</div>
+  <div class="palette-desc">Ties to the mascot. Teal accents pulled from the whale, hot amber gold, magenta for drama. Branded and bold.</div>
+  <div class="swatches">
+    <div class="swatch light-text" style="background: #080810;">BG Primary<br>#080810</div>
+    <div class="swatch light-text" style="background: #101020;">BG Secondary<br>#101020</div>
+    <div class="swatch dark-text" style="background: #2dd4bf;">Whale Teal<br>#2DD4BF</div>
+    <div class="swatch dark-text" style="background: #ffb800;">Amber Gold<br>#FFB800</div>
+    <div class="swatch dark-text" style="background: #00ff88;">Cash Green<br>#00FF88</div>
+    <div class="swatch light-text" style="background: #ff2d7a;">Hot Magenta<br>#FF2D7A</div>
+    <div class="swatch light-text" style="background: #8b5cf6;">Wild Purple<br>#8B5CF6</div>
+    <div class="swatch dark-text" style="background: #f0f0f0;">Text<br>#F0F0F0</div>
+  </div>
+  <div class="preview" style="background: #080810;">
+    <div class="preview-header" style="color: #ffb800; text-shadow: 0 0 20px rgba(255,184,0,0.4);">🏆 Leaderboard</div>
+    <div class="preview-row" style="background: linear-gradient(90deg, rgba(255,184,0,0.12), transparent); border-left: 3px solid #ffb800; box-shadow: 0 0 12px rgba(255,184,0,0.08);">
+      <span class="preview-rank" style="color: #ffb800;">1</span>
+      <span class="preview-name" style="color: #f0f0f0;">POC — Dodgers</span>
+      <span class="preview-stat" style="color: #00ff88; text-shadow: 0 0 8px rgba(0,255,136,0.4);">12 HR</span>
+    </div>
+    <div class="preview-row" style="background: rgba(255,255,255,0.03); border-left: 3px solid transparent;">
+      <span class="preview-rank" style="color: #555;">2</span>
+      <span class="preview-name" style="color: #f0f0f0;">MVB — Yankees</span>
+      <span class="preview-stat" style="color: #2dd4bf;">10 HR</span>
+    </div>
+    <div class="preview-row" style="background: rgba(255,255,255,0.03); border-left: 3px solid transparent;">
+      <span class="preview-rank" style="color: #555;">3</span>
+      <span class="preview-name" style="color: #f0f0f0;">Dubov — Phillies</span>
+      <span class="preview-stat" style="color: #ccc;">9 HR</span>
+    </div>
+    <div class="preview-row" style="background: rgba(255,45,122,0.08); border-left: 3px solid #ff2d7a;">
+      <span class="preview-rank" style="color: #ff2d7a;">16</span>
+      <span class="preview-name" style="color: #666;">Brolf — A's</span>
+      <span class="preview-stat" style="color: #ff2d7a; text-shadow: 0 0 8px rgba(255,45,122,0.3);">2 HR</span>
+    </div>
+  </div>
+</div>
+
+<!-- A3: Electric Dugout -->
+<div class="palette-section">
+  <div class="palette-title">A3 — Electric Dugout</div>
+  <div class="palette-desc">Warmest dark mode. Charcoal with amber undertone, burnt orange leader accent, electric lime stats. Sports bar with neon signs.</div>
+  <div class="swatches">
+    <div class="swatch light-text" style="background: #0a0908;">BG Primary<br>#0A0908</div>
+    <div class="swatch light-text" style="background: #161412;">BG Secondary<br>#161412</div>
+    <div class="swatch dark-text" style="background: #ff8c00;">Burnt Orange<br>#FF8C00</div>
+    <div class="swatch dark-text" style="background: #ffd700;">Electric Gold<br>#FFD700</div>
+    <div class="swatch dark-text" style="background: #76ff03;">Lime Green<br>#76FF03</div>
+    <div class="swatch light-text" style="background: #ff1a1a;">Siren Red<br>#FF1A1A</div>
+    <div class="swatch dark-text" style="background: #00bcd4;">Cool Teal<br>#00BCD4</div>
+    <div class="swatch dark-text" style="background: #f5f0e8;">Warm White<br>#F5F0E8</div>
+  </div>
+  <div class="preview" style="background: #0a0908;">
+    <div class="preview-header" style="color: #ff8c00; text-shadow: 0 0 20px rgba(255,140,0,0.4);">🏆 Leaderboard</div>
+    <div class="preview-row" style="background: linear-gradient(90deg, rgba(255,140,0,0.12), transparent); border-left: 3px solid #ff8c00; box-shadow: 0 0 12px rgba(255,140,0,0.08);">
+      <span class="preview-rank" style="color: #ff8c00;">1</span>
+      <span class="preview-name" style="color: #f5f0e8;">POC — Dodgers</span>
+      <span class="preview-stat" style="color: #76ff03; text-shadow: 0 0 8px rgba(118,255,3,0.4);">12 HR</span>
+    </div>
+    <div class="preview-row" style="background: rgba(255,255,255,0.03); border-left: 3px solid transparent;">
+      <span class="preview-rank" style="color: #555;">2</span>
+      <span class="preview-name" style="color: #f5f0e8;">MVB — Yankees</span>
+      <span class="preview-stat" style="color: #ffd700;">10 HR</span>
+    </div>
+    <div class="preview-row" style="background: rgba(255,255,255,0.03); border-left: 3px solid transparent;">
+      <span class="preview-rank" style="color: #555;">3</span>
+      <span class="preview-name" style="color: #f5f0e8;">Dubov — Phillies</span>
+      <span class="preview-stat" style="color: #ccc;">9 HR</span>
+    </div>
+    <div class="preview-row" style="background: rgba(255,26,26,0.08); border-left: 3px solid #ff1a1a;">
+      <span class="preview-rank" style="color: #ff1a1a;">16</span>
+      <span class="preview-name" style="color: #666;">Brolf — A's</span>
+      <span class="preview-stat" style="color: #ff1a1a; text-shadow: 0 0 8px rgba(255,26,26,0.3);">2 HR</span>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
